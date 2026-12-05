@@ -1,214 +1,226 @@
-<div align="center">
-  
-  <!-- Animated Header -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=SAGAAR&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=SAtudent%20at%20[Your company]&descAlign=50&descAlignY=51&descSize=16"/>
-  
-  <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=800&height=100&lines=[Your bio];"Fail fast, learn faster, build better."" alt="Typing Animation"/>
-  
+ <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SAGAAR&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=58&descSize=17"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=AI+Engineering+Enthusiast;Building+AI-Powered+Applications;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+Ideas+Into+Intelligent+Systems" alt="Typing SVG"/>
+
+**Fail fast. Learn faster. Build better.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-sagaar02-181717?style=for-the-badge&logo=github)](https://github.com/sagaar02)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagaarsuresh2@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=sagaar02&style=for-the-badge&color=blueviolet)
+
 </div>
 
 ---
 
-<div align="center">
-
-## 🎯 WHO AM I?
-
-<table>
-<tr>
-<td>
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300">
-</td>
-<td>
+## 👨‍💻 ABOUT ME
 
 ```yaml
-name: SAGAAR
-located_in: India/chennai
-current_company: [Your company]
-current_role: SAtudent
-education: [Your education]
-website: [Your website]
+name: Sagaar
+location: Chennai, India
+education: B.Tech - Artificial Intelligence and Data Science
+college: Meenakshi Sundararajan Engineering College
+graduation: 2028
 
-currently_learning: AI engineering, Python, Java, DSA, LLMs, RAG, AI agents, backend development, system design and cloud technologies
-2024_goal: Build intelligent applications, AI agents, AI-powered platforms, and scalable systems that integrate multiple AI models and services.
-hobbies: Exploring new technologies, experimenting with AI and building side projects
+career_goal: AI Engineer
+specialization: AI Platform Engineering
+
+currently_exploring:
+  - Artificial Intelligence
+  - Machine Learning
+  - Large Language Models
+  - Retrieval Augmented Generation
+  - AI Agents and Multi-Agent Systems
+  - Backend Engineering
+  - System Design
+  - Cloud and AI Infrastructure
+
+interests:
+  - Building intelligent applications
+  - Experimenting with AI technologies
+  - Open-source development
+  - Solving real-world problems
+
+motto: "Fail fast, learn faster, build better."
 ```
 
-</td>
-</tr>
-</table>
+I'm an AI & Data Science undergraduate passionate about building intelligent applications and scalable AI-powered systems.
 
-</div>
+My primary interest lies in **AI Engineering and AI Platform Engineering**, where I explore the intersection of machine learning, LLMs, agentic systems, backend development and software engineering.
+
+I enjoy transforming ideas into practical projects, experimenting with emerging technologies and continuously improving my engineering skills.
 
 ---
-
-<div align="center">
 
 ## 🚀 TECH STACK & TOOLS
 
-<img src="https://skillicons.dev/icons?i=[![My Skills](https://skillicons.dev/icons?i=js,nodejs,python,fastapi,mongodb,mysql,postgresql,supabase,mongoose,aws,flutter,figma,scikitlearn,numpy,pandas,git,vscode,github)](https://skillicons.dev)&perline=8" />
+### Programming Languages
 
-<br/><br/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js&perline=8" />
+</p>
 
-<!-- Programming Languages -->
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> **Languages I Speak:**
+### AI & Machine Learning
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sagaar02&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=8" />
+</p>
 
-</div>
+**Currently exploring:** LLMs, Hugging Face, Transformers, LangGraph, RAG, embeddings, vector databases, AI agents and model deployment.
 
----
+### Backend & Databases
 
-<div align="center">
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,express,mongodb,postgres,mysql,supabase&perline=8" />
+</p>
 
-## 📊 GITHUB ANALYTICS
+### Cloud, Development & Tools
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sagaar02&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sagaar02&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sagaar02&custom_title=SAGAAR's%20GitHub%20Activity%20Graph&bg_color=1a1b27&color=628fdb&line=628fdb&point=628fdb&area_color=628fdb&title_color=628fdb&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🏆 ACHIEVEMENTS & TROPHIES
-
-<img src="https://media.giphy.com/media/3oz8xtBx06mcZWoNJm/giphy.gif" width="40">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sagaar02&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%"/>
-
-</div>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws,linux,figma&perline=8" />
+</p>
 
 ---
 
-<div align="center">
+## 🧠 CURRENT LEARNING FOCUS
+
+| Area | Learning Focus |
+|---|---|
+| Programming | Python, Java, C++ |
+| Problem Solving | DSA and algorithms |
+| AI Engineering | Machine Learning and Deep Learning |
+| LLM Engineering | Transformers, LLM integration |
+| AI Agents | Agent workflows and orchestration |
+| RAG Systems | Embeddings and vector databases |
+| Backend | FastAPI, Node.js and REST APIs |
+| Databases | MongoDB and PostgreSQL |
+| Infrastructure | Docker, cloud and system design |
+
+---
 
 ## 💼 FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="50%">
+### 1. 🚀 LogiPilot AI
 
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="100%"/>
+An AI-powered logistics intelligence platform focused on improving logistics operations through intelligent assistance, predictive insights, route intelligence and AI-driven recommendations.
 
-### 🎨 Animal Health AI
+**Tech Stack:**
+`React` `Node.js` `Python` `MongoDB` `LLM APIs` `AI Agents` `Machine Learning`
 
-[Your projectDescription1]
+[![GitHub Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sagaar02/LOGIPIOLT)
 
-**Tech Stack:** `Python, FastAPI, React, PyTorch, YOLO, OpenCV, MongoDB.`
+---
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=netlify)]([Your projectLink1])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo1])
+### 2. 🤖 Homigo AI — Personal Chief of Staff
 
-</td>
-<td width="50%">
+An AI-powered personal assistant designed to manage everyday workflows, organize information, maintain contextual memory and support intelligent automation.
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
+**Tech Stack:**
+`React` `Node.js` `MongoDB Atlas` `Supabase Auth` `Ollama` `Qwen3 4B` `Google OAuth`
 
-### 🚀 LogiPilot AI
+---
 
-[Your projectDescription2]
+### 3. 🐾 Animal Health AI
 
-**Tech Stack:** `React, Node.js, Python, MongoDB, LLM APIs, AI Agents, Machine Learning.`
+An AI-assisted animal monitoring project exploring computer vision, object detection and movement analysis to support animal health monitoring.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)]([Your projectLink2])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo2])
+**Tech Stack:**
+`Python` `PyTorch` `YOLO` `DeepLabCut` `OpenCV` `Google Colab`
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+---
 
-<img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="100%"/>
+### 4. 🔍 Fraud Payment Detection
 
-### 🔥 FlowForge AI
+A machine learning project focused on identifying potentially fraudulent payment transactions using anomaly detection techniques.
 
-[Your projectDescription3]
+**Tech Stack:**
+`Python` `Scikit-learn` `Isolation Forest` `Data Analysis`
 
-**Tech Stack:** `Python · FastAPI · React · LangGraph · MongoDB`
+---
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=heroku)]([Your projectLink3])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo3])
+## 🔬 CURRENT EXPLORATIONS
 
-</td>
-<td width="50%">
+I'm also interested in exploring:
 
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="100%"/>
+- **CodeSense AI:** AI-powered code review and debugging assistant.
+- **DocuMind:** Document intelligence and RAG-based question answering.
+- **FlowForge AI:** Visual AI workflow and multi-agent orchestration platform.
+- **ModelWatch:** ML model monitoring and performance tracking.
 
-### ⚡ [Your projectName4]
+These are areas of exploration and potential future projects.
 
-[Your projectDescription4]
+---
 
-**Tech Stack:** `[Your projectStack4]`
+## 📊 GITHUB ANALYTICS
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=firebase)]([Your projectLink4])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo4])
+<div align="center">
 
-</td>
-</tr>
-</table>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sagaar02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagaar02&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sagaar02&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
+## 📈 CONTRIBUTION ACTIVITY
+
 <div align="center">
 
-## 🎯 CURRENT FOCUS
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sagaar02&theme=tokyo-night&hide_border=true&area=true" />
 
-<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
+</div>
+
+---
+
+## 🎯 CURRENT GOALS
 
 ```mermaid
-graph LR
-    A[🔭 Currently Working On] --> B[Homigo AI — LLMs, automation and agent orchestration]
-    C[🌱 Learning] --> D[AI engineering, Python, Java, DSA, LLMs, RAG, AI agents, backend development, system design and cloud technologies]
-    E[💬 Ask Me About] --> F[AI/ML STUDENT]
-    G[⚡ Fun Fact] --> H[I sometimes start building something just because I'm curious whether I can.]
-    
-    style A fill:#ff6b6b
-    style C fill:#4ecdc4
-    style E fill:#45b7d1
-    style G fill:#96ceb4
+graph TD
+    A["AI Engineering Journey"] --> B["Strong Programming Fundamentals"]
+    A --> C["Machine Learning & Deep Learning"]
+    A --> D["LLMs, RAG & AI Agents"]
+    A --> E["Backend & System Design"]
+
+    B --> F["Production-Ready AI Applications"]
+    C --> F
+    D --> F
+    E --> F
+
+    F --> G["AI Engineering Internship"]
+    G --> H["AI Platform Engineering"]
+    H --> I["Build My Own AI Products"]
+
+    style A fill:#203A43,color:#fff
+    style F fill:#1F6FEB,color:#fff
+    style I fill:#238636,color:#fff
 ```
 
-</div>
+- Strengthen programming and DSA fundamentals.
+- Build production-oriented AI applications.
+- Develop practical LLM and agent engineering skills.
+- Learn scalable backend and infrastructure engineering.
+- Contribute to meaningful open-source projects.
+- Secure an AI/ML engineering internship.
 
 ---
-
-<div align="center">
-
-## 📈 CONTRIBUTION GRAPH
-
-<img src="https://raw.githubusercontent.com/sagaar02/sagaar02/output/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-<div align="center">
 
 ## 🌐 CONNECT WITH ME
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30">
+<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)]([Your website])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[Your linkedinUsername])
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/[Your twitterUsername])
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/[Your instagramUsername])
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/[Your youtubeChannel])
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagaarsuresh2@gmail.com)
+<a href="https://github.com/sagaar02">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-### 💬 Let's Talk About:
-- 🔥 Web Development & Modern Frameworks
-- 🤖 AI/ML & Data Science
-- 🎨 UI/UX Design Principles
-- 🚀 Startup Ideas & Innovation
-- 📚 Tech Books & Learning Resources
+<a href="mailto:sagaarsuresh2@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
@@ -216,33 +228,16 @@ graph LR
 
 <div align="center">
 
-## 📊 WEEKLY DEVELOPMENT BREAKDOWN
+### 💡 A LITTLE MORE ABOUT ME
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+📸 Photography  
+🥾 Hiking and exploring new places  
+🎸 Playing guitar  
+🍳 Experimenting with international cuisines  
+🤖 Exploring AI and building side projects  
 
-</div>
+**"Great things are built one experiment at a time."**
 
----
-
-<div align="center">
-
-## 🎵 SPOTIFY PLAYING
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/spotify-playing)](https://spotify-github-profile.vercel.app/api/spotify-playing)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=sagaar02&label=Profile%20Views&color=brightgreen&style=for-the-badge" />
-
-<img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="20%">
-
-### Thanks for visiting! Have a great day! ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
 
 </div>
